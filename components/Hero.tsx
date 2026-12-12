@@ -94,7 +94,7 @@ function LanternWindow() {
   }, []);
 
   return (
-    <div className="rise relative justify-self-center max-lg:order-first max-lg:w-[min(340px,80%)] lg:w-[min(480px,100%)]" style={delay(0.22)}>
+    <div className="rise relative justify-self-center max-lg:order-first max-lg:w-[min(290px,72%)] lg:w-[min(480px,100%)]" style={delay(0.22)}>
       <div
         ref={win}
         className="win relative aspect-[4/5] overflow-hidden rounded-[240px_240px_30px_30px] bg-[#0d0704] shadow-[0_60px_90px_-40px_rgba(31,17,9,.8),0_0_0_8px_var(--color-paper),0_0_0_9px_rgba(31,17,9,.12)]"
@@ -108,13 +108,13 @@ function LanternWindow() {
           ✦ <span className="win-hint-d">Move your light over the shop</span>
         </div>
       </div>
-      <svg viewBox="0 0 120 120" aria-hidden className="spin pointer-events-none absolute -right-5 top-[14%] size-[104px] max-lg:-right-2 max-lg:size-[84px]">
+      <svg viewBox="0 0 120 120" aria-hidden className="spin pointer-events-none absolute -right-5 top-[14%] size-[104px] max-lg:-right-3 max-lg:bottom-[10%] max-lg:top-auto max-lg:size-[76px]">
         <defs><path id="ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" /></defs>
         <circle cx="60" cy="60" r="58" fill="#1f1109" />
         <text fill="#f0c981" fontSize="10" fontWeight="600"><textPath href="#ring" textLength="272" lengthAdjust="spacing">SLOW DRIP · PHIN VIỆT · BULACAN · </textPath></text>
         <circle cx="60" cy="60" r="5" fill="#b4802a" />
       </svg>
-      <div className="absolute -left-6 top-[42%] -rotate-[4deg] rounded-2xl bg-ink px-[18px] py-3.5 text-[.8rem] leading-snug text-ivory shadow-[0_20px_30px_-14px_rgba(0,0,0,.6)] max-lg:-left-3.5">
+      <div className="absolute -left-6 top-[42%] -rotate-[4deg] rounded-2xl bg-ink px-[18px] py-3.5 text-[.8rem] leading-snug text-ivory shadow-[0_20px_30px_-14px_rgba(0,0,0,.6)] max-lg:left-3 max-lg:top-[6%] max-lg:origin-top-left max-lg:scale-90">
         <b className="block text-[1.08rem] font-medium text-glow">Lanterns on,</b>every night.
       </div>
     </div>
